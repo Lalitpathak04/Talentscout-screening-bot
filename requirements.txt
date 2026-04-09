@@ -1,0 +1,6 @@
+PyPDF2
+streamlit
+groq
+python-dotenv
+pydantic
+dotenv
